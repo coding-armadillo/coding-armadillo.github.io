@@ -1,0 +1,68 @@
+[project]
+site_name = "coding-armadillo.github.io"
+site_author = "Coding Armadillo"
+repo_name = "coding-armadillo.github.io"
+repo_url = "https://github.com/coding-armadillo/coding-armadillo.github.io"
+copyright = "Copyright &copy; 2019 - 2026 Coding Armadillo"
+nav = ["index.md"]
+
+[project.plugins.minify]
+minify_html = true
+minify_css = true
+
+[project.plugins.glightbox]
+auto_caption = true
+
+[project.plugins.git-revision-date-localized]
+type = "timeago"
+enable_creation_date = true
+fallback_to_build_date = true
+
+[project.plugins.blog]
+blog_dir = "."
+post_url_format = "{slug}"
+
+[project.theme]
+variant = "classic"
+favicon = "https://raw.githubusercontent.com/coding-armadillo/logo/main/coding-armadillo-web.png"
+logo = "https://raw.githubusercontent.com/coding-armadillo/logo/main/coding-armadillo-web.png"
+font.text = "Roboto"
+features = ["header.autohide", "navigation.top"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "material/brightness-auto"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "orange"
+accent = "green"
+toggle.icon = "material/toggle-switch"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "amber"
+accent = "light green"
+toggle.icon = "material/toggle-switch-off-outline"
+toggle.name = "Switch to light mode"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/coding-armadillo"
+
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.snippets = {}
+pymdownx.superfences = {}
+pymdownx.tilde = {}
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
